@@ -4,6 +4,7 @@
 
 **Full-stack developer & open-source contributor** (Rocket.Chat · Apicurio · App Inventor · OpenAirInterface · p5.js) · B.E. CSE (AI/ML) · Bengaluru, India
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Website-21262D?style=flat-square&labelColor=161B22&logo=googlechrome&logoColor=E8C547)](https://dsaicharan072-cmyk.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-21262D?style=flat-square&labelColor=161B22&logo=linkedin&logoColor=E8C547)](https://linkedin.com/in/saicharan-d)
 [![LeetCode](https://img.shields.io/badge/LeetCode-366%2B%20Solved-21262D?style=flat-square&labelColor=161B22&logo=leetcode&logoColor=E8C547)](https://leetcode.com/SaiCharan072)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Profile-21262D?style=flat-square&labelColor=161B22&logo=codeforces&logoColor=E8C547)](https://codeforces.com/profile/SaiCharan072)
@@ -107,7 +108,7 @@
 | **CoachGhost** | Multi-agent AI scouting platform: 4 agents in an async pipeline analyse opponent match footage and stream tactical reports (<2 s first token) | FastAPI · React/Vite · Gemini 2.5 Flash · Groq Llama 3.3 70B · BART-MNLI |
 | **Movie Review Platform** | CRUD REST API for movies, reviews and ratings with a custom trending algorithm (top 5 by weighted rating) | Express · MongoDB |
 | **[AI Chatbot](https://github.com/dsaicharan072-cmyk/chatbot2.0)** | Chatbot built on the Gemini API | Express · Gemini API |
-| **[Portfolio](https://github.com/dsaicharan072-cmyk/profile-portfolio)** | Personal portfolio site | HTML · CSS · JS |
+| **[Portfolio (Live)](https://dsaicharan072-cmyk.github.io/portfolio/)** | Personal portfolio site | HTML · CSS · JS |
 <!-- TODO: verify repos - AI Mock Interview Platform (repo 'interview' exists but is empty/uninitialized), GroupConnect, and Rehab AI do not currently exist as populated public repositories on GitHub -->
 
 **Also built:** Real-Time Chat App (Socket.IO) · Blogging Platform (Express/MongoDB) · PID Line-Following Robot (Arduino)
